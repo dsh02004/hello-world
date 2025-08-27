@@ -1,2 +1,2 @@
 # hello-world
-This repository is for practice the GitHub Flow.
+I am the oldest "student" who is attending Michael Rozman's lectures.
